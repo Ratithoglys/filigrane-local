@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1c1c1e"/>
+  <clipPath id="card"><rect x="10" y="15" width="44" height="32" rx="5"/></clipPath>
+  <rect x="10" y="15" width="44" height="32" rx="5" fill="#ffffff"/>
+  <g clip-path="url(#card)">
+    <circle cx="21.5" cy="25.5" r="5.5" fill="#aaaaaa"/>
+    <path d="M14 40a7.5 7.5 0 0 1 15 0z" fill="#aaaaaa"/>
+    <rect x="32" y="22" width="15" height="3.4" rx="1.7" fill="#bebebe"/>
+    <rect x="32" y="28.5" width="12" height="3.4" rx="1.7" fill="#bebebe"/>
+    <rect x="16" y="40" width="32" height="3.4" rx="1.7" fill="#bebebe"/>
+    <polygon points="6,47 58,18 58,29 6,58" fill="#b34700" opacity="0.85"/>
+  </g>
+  <path d="M45.5 45v-2.5a4.5 4.5 0 0 1 9 0V45" fill="none" stroke="#b34700" stroke-width="3"/>
+  <rect x="42" y="45" width="16" height="13" rx="3" fill="#b34700" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="50" cy="50.8" r="1.8" fill="#ffffff"/>
+  <rect x="49.4" y="51" width="1.2" height="3.5" fill="#ffffff"/>
+</svg>
